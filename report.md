@@ -1,10 +1,10 @@
-## Canal check Mon Nov 30 07:24:46 UTC 2026
-- 200 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+## Canal check Tue Dec  1 01:34:20 UTC 2026
+- 403 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 - 000000 http://45.173.231.22:8000/play/a053/index.m3u8
 - 200 http://181.78.197.59:8000/play/a07g/index.m3u8
 - 200 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 - 404 http://190.128.214.97:64333/play/a008/index.m3u8
-- 200 http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
+- 403 http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
 - 200 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 - 404 http://190.128.214.97:64333/play/a010/index.m3u8
 - 200 http://181.78.197.59:8000/play/a07f/index.m3u8
@@ -45,14 +45,14 @@
 - 511 http://slayerteam.in.rs:80/play/live.php?mac=00:1A:79:66:0A:2C&stream=83453&extension=ts&play_token=dNJBdxFfT9
 - 512 http://glassx42.xyz:8080/live/BuZ5PQkccp/e5KyHEvaPZ/825895.ts
 - 512 http://glassx42.xyz:8080/live/BuZ5PQkccp/e5KyHEvaPZ/641706.ts
-- 200 http://45.134.141.161:2200/ARG/TNT/index.m3u8
+- 403 http://45.134.141.161:2200/ARG/TNT/index.m3u8
 - 200 http://138.121.15.230:9002/SONY/index.m3u8
-- 200 http://45.134.141.161:2200/ARG/TCM/index.m3u8
-- 200 http://45.134.141.161:2200/ARG/USA/index.m3u8
+- 403 http://45.134.141.161:2200/ARG/TCM/index.m3u8
+- 403 http://45.134.141.161:2200/ARG/USA/index.m3u8
 - 200 http://45.171.64.30:6060/play/a005/index.m3u8
 - 000000 http://72.1.184.5:8089/play/a05i/index.m3u8
 - 200 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 - 200 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
-- 200 http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
-- 200 http://45.134.141.161:2200/ARG/Disney_Junior/index.m3u8
+- 403 http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
+- 403 http://45.134.141.161:2200/ARG/Disney_Junior/index.m3u8
 - 200 http://158.172.217.18:8000/play/a03a/index.m3u8
