@@ -1,4 +1,4 @@
-## Canal check Fri Dec  4 20:34:07 UTC 2026
+## Canal check Sat Dec  5 06:58:41 UTC 2026
 - 403 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 - 000000 http://45.173.231.22:8000/play/a053/index.m3u8
 - 200 http://181.78.197.59:8000/play/a07g/index.m3u8
