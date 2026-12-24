@@ -1,4 +1,4 @@
-## Canal check Wed Dec 23 22:43:25 UTC 2026
+## Canal check Thu Dec 24 05:35:48 UTC 2026
 - 403 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 - 000000 http://45.173.231.22:8000/play/a053/index.m3u8
 - 000000 http://181.78.197.59:8000/play/a07g/index.m3u8
@@ -11,8 +11,8 @@
 - 200 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 - 403 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
 - 200 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-- 000000 http://38.65.175.84:8000/play/a0ch/index.m3u8
-- 000000 https://nd106.republicaservers.com:4433/c7827.mp4
+- 200 http://38.65.175.84:8000/play/a0ch/index.m3u8
+- 200000 https://nd106.republicaservers.com:4433/c7827.mp4
 - 200 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 - 000000 http://38.187.7.252:8000/play/a03d/index.m3u8
 - 403 http://190.128.214.97:64333/play/a02i/index.m3u8
